@@ -1,0 +1,18 @@
+{
+  "client_id": "https://mohamad824.github.io/backupblindspot-privacy/oauth/client-metadata.json",
+  "client_name": "BackupBlindspot MCP Verification Client",
+  "client_uri": "https://github.com/mohamad824/backupblindspot",
+  "redirect_uris": [
+    "https://mohamad824.github.io/backupblindspot-privacy/oauth/callback.html",
+    "http://127.0.0.1:6276/oauth/callback",
+    "http://localhost:6274/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "read:me read:jira-work write:jira-work search:confluence read:confluence-user read:page:confluence read:space:confluence read:all:twg"
+}
