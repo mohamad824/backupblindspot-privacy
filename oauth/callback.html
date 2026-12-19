@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><title>BackupBlindspot MCP OAuth callback</title>
+<body style="font-family:system-ui;margin:2rem"><h1>BackupBlindspot MCP OAuth callback</h1>
+<p>Authorization response received. The code below is single-use and bound by PKCE.</p>
+<pre id="out">reading…</pre>
+<script>
+const q=new URLSearchParams(location.search);
+document.getElementById('out').textContent=JSON.stringify(Object.fromEntries(q.entries()),null,2);
+</script></body>
